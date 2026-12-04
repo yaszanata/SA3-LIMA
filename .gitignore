@@ -1,0 +1,4 @@
+projeto-motos/backend/node_modules
+.env
+ntm-dbug.log*
+yarn-error.log*
